@@ -1,3 +1,6 @@
+# NAME:OLOM BLESSING MERCY
+# MATRIC NO: 230502050
+
 #Recursion to sum the first 10 numbers
 def sum_n(n):
     if n == 0:

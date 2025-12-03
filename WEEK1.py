@@ -1,3 +1,6 @@
+# NAME: OLOM BLESSING MERCY
+# MATRIC NO: 230502050
+
 # ==============================
 #   LINKED LIST IMPLEMENTATION
 #   File type: .py (Python)
